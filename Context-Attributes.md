@@ -14,16 +14,27 @@ Environment variables as a Hash(String, String). If it is specified multiple tim
 
 A Bool that specifies whether to pass the current environment variables to runner processes. If true, the variables are not passed. If it is specified multiple times, the nearest one is used. The default value is false. 
 
-## input
+## input, output, error
 
-## output
+IO pipes passed to runner processes. The types are:
 
-## error
+* Run::Io.null: a new pipe
+* IO::FileDescriptor: an arbitrary file IO
+* true: the current process's standard IO (STDIN/STDOUT/STDERR)
+* false: no pipe (/dev/null)
 
-##
+If it is specified multiple times, the nearest one is used. The default value is true.
+
+## shell
+
+A Bool that specifies whether to run commands in the system's shell. If it is specified multiple times, the nearest one is used. The default value is true.
 
 ## chdir
 
 A working directory's path as a String. If it is specified multiple times, all the paths are concatenated from one of the outside. Relative paths are resolved.
 
 ## async
+
+A Bool that specifies whether to run commands asynchronously. If it is specified multiple times, the nearest one is used. The default value is true.
+
+Note: This attribute is only for command groups. Running a single command is always asynchronous.
