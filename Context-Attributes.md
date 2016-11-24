@@ -35,6 +35,6 @@ A working directory's path as a String. If it is specified multiple times in nes
 
 ## async
 
-A Bool that specifies whether to run commands asynchronously. If it is specified multiple times in nested contexts, the nearest one is used. The default value is true.
+A Bool that specifies whether to run commands asynchronously. If it is specified multiple times in nested contexts, the nearest one is used. The default value is false.
 
 Note: This attribute is only for command groups. Running a single command is always asynchronous.
