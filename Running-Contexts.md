@@ -12,7 +12,7 @@ cmd.run "pwd", chdir: "/path/to/absolute" # => prints "/path/to/absolute"
 You can nest contexts using command groups, ad infinitum.
 
 ```crystal
-cg = Run::CommandGroup.new("/path/to/base") do |g|
+cg = Run::CommandGroup.new(chdir: "/path/to/base") do |g|
   g.group(chdir: "foo") do |g|
     g.group(chdir: "bar") do |g|
       g.group(chdir: "baz") do |g|
