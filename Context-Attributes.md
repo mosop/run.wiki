@@ -24,6 +24,6 @@ A Bool that specifies whether to pass the current environment variables to runne
 
 ## chdir
 
-A working directory's path as a String. If it is specified multiple times, all the paths are concatenated from one of the outside. Relative paths is converted to absolute ones.
+A working directory's path as a String. If it is specified multiple times, all the paths are concatenated from one of the outside. Relative paths are resolved.
 
 ## async
