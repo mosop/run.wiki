@@ -4,11 +4,11 @@ A command name as a String. If it is specified multiple times, the nearest one i
 
 ## args
 
-Arguments as an Array(String). If it is specified multiple times, all the values are concatenated from one of the outside.
+Arguments as an Array(String). If it is specified multiple times, all the values are concatenated from outside.
 
 ## env
 
-Environment variables as a Hash(String, String). If it is specified multiple times, all the values are merged from one of the outside. 
+Environment variables as a Hash(String, String). If it is specified multiple times, all the values are merged from outside. 
 
 ## clear_env
 
@@ -31,7 +31,7 @@ A Bool that specifies whether to run commands in the system's shell. If it is sp
 
 ## chdir
 
-A working directory's path as a String. If it is specified multiple times, all the paths are concatenated from one of the outside. Relative paths are resolved.
+A working directory's path as a String. If it is specified multiple times, all the paths are concatenated from outside. Relative paths are resolved.
 
 ## async
 
