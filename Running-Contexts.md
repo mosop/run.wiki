@@ -4,8 +4,8 @@ Running contexts can be nested. For exmample, you can specify a base directory a
 
 ```crystal
 cmd = Command.new(chdir: "/path/to/base")
-cmd.run(chdir: "relative").wait
-cmd.run(chdir: "../parent_directory").wait
-cmd.run(chdir: "/path/to/another_absolute").wait
+cmd.run "pwd", chdir: "relative" # => prints "/path/to/base/relative"
+cmd.run "pwd", chdir: "../sibling" # => prints "/path/to/sibling"
+cmd.run "pwd", chdir: "/path/to/another_absolute" # => prints "/path/to/another_absolute"
 ```
 
