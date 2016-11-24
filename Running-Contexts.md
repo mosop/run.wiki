@@ -8,4 +8,3 @@ cmd.run "pwd", chdir: "relative" # => prints "/path/to/base/relative"
 cmd.run "pwd", chdir: "../sibling" # => prints "/path/to/sibling"
 cmd.run "pwd", chdir: "/path/to/absolute" # => prints "/path/to/absolute"
 ```
-
