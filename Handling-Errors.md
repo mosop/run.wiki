@@ -35,7 +35,7 @@ You can specify signal numbers.
 ```crystal
 cg = Run::CommandGroup.new do |g|
   g.command "wget", %w(http://essential.com), abort_on_error: true
-  g.command "wget", %w(http://optional.com), abort_signal: Signal::KILL
+  g.command "wget", %w(http://optional.com), abort_signal: Signal::INT
 end
 ```
 
