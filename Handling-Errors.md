@@ -8,7 +8,7 @@ If you want to abort running processes when some command fails, set the `abort_o
 
 ```crystal
 cg = Run::CommandGroup.new do |g|
-  g.command "wget", %w(http://essential.com), abort_on_error: true,
+  g.command "wget", %w(http://essential.com), abort_on_error: true
   g.command "wget", %w(http://optional.com)
 end
 
@@ -21,7 +21,7 @@ In parallel processing, some processes may have been already started before othe
 
 ```crystal
 cg = Run::CommandGroup.new do |g|
-  g.command "wget", %w(http://essential.com), abort_on_error: true,
+  g.command "wget", %w(http://essential.com), abort_on_error: true
   g.command "wget", %w(http://optional.com)
 end
 
@@ -34,7 +34,7 @@ You can specify signal numbers.
 
 ```crystal
 cg = Run::CommandGroup.new do |g|
-  g.command "wget", %w(http://essential.com), abort_on_error: true,
+  g.command "wget", %w(http://essential.com), abort_on_error: true
   g.command "wget", %w(http://optional.com), abort_signal: Signal::KILL
 end
 
