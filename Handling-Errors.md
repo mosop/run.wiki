@@ -15,7 +15,7 @@ end
 cg.run
 ```
 
-In this example, if `wget http://essentail.com` returns an error status, the following command will never run.
+In this example, if `wget http://essentail.com` returns an error code, the following command will never run.
 
 In parallel processing, some processes may have been already started before other commands fail. In that case, exit signals are sent to the existing processes. 
 
@@ -28,6 +28,16 @@ end
 cg.run parallel: true
 ```
 
-In this example, a TERM signal is sent to the process of `wget http://optional.com`, if the process is started and continued, when `wget http://essential.com` fails.   
+In this example, if `wget http://essential.com` returns an error code. a TERM signal is sent to the process of `wget http://optional.com`, only if the process is left.
 
+You can specify signal numbers.
+
+```crystal
+cg = Run::CommandGroup.new do |g|
+  g.command "wget", %w(http://essential.com), abort_on_error: true,
+  g.command "wget", %w(http://optional.com), abort_signal: Signal::KILL
+end
+
+cg.run parallel: true
+```
 
