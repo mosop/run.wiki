@@ -20,7 +20,7 @@ IOs passed to runner processes. The types are:
 
 * `Run::Io::PIPE`: a new pipe
 * an object of `IO::FileDescriptor`: an arbitrary file IO
-* `true` or `Run::Io::PARENT`: the current process's standard IO (STDIN/STDOUT/STDERR)
+* `true` or `Run::Io::PARENT`: the standard IO of the parent process of a running process (STDIN/STDOUT/STDERR)
 * `false` or `Run::Io::NULL`: no IO (/dev/null)
 
 If it is specified multiple times in nested contexts, the nearest one is used. The default value is true.
