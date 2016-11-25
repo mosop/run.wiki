@@ -16,12 +16,12 @@ A Bool that specifies whether to pass the current environment variables to runne
 
 ## input, output, error
 
-IO pipes passed to runner processes. The types are:
+IOs passed to runner processes. The types are:
 
-* Run::Io.null: a new pipe
-* IO::FileDescriptor: an arbitrary file IO
-* true: the current process's standard IO (STDIN/STDOUT/STDERR)
-* false: no pipe (/dev/null)
+* `Run::Io::PIPE`: a new pipe
+* an object of `IO::FileDescriptor`: an arbitrary file IO
+* `true` or `Run::Io::PARENT`: the current process's standard IO (STDIN/STDOUT/STDERR)
+* `false` or `Run::Io::NULL: no IO (/dev/null)
 
 If it is specified multiple times in nested contexts, the nearest one is used. The default value is true.
 
