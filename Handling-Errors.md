@@ -25,7 +25,7 @@ cg = Run::CommandGroup.new do |g|
   g.command "wget", %w(http://optional.com)
 end
 
-cg.run
+cg.run parallel: true
 ```
 
 In this example, a TERM signal is sent to the process of `wget http://optional.com`, if the process is started and continued, when `wget http://essential.com` fails.   
