@@ -30,7 +30,7 @@ cg.run parallel: true
 
 In this example, if `wget http://essential.com` exits with an error. a TERM signal is sent to the process of `wget http://optional.com`, only if the process is left.
 
-You can specify signal numbers with the `abort_signal` attribute.
+You can specify a signal number with the `abort_signal` attribute.
 
 ```crystal
 cg = Run::CommandGroup.new do |g|
