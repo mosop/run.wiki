@@ -1,4 +1,4 @@
-Commands run asynchronously in forked processes. For example, the following code is wrong.
+Commands are run asynchronously in forked processes. For example, the following code is wrong.
 
 ```crystal
 process = Run::Command.new("sleep", %w(100)).run
