@@ -21,7 +21,7 @@ A Bool that specifies whether to pass the current environment variables to runne
 IOs passed to runner processes. The types are:
 
 * `Run::Io::PIPE`: a new pipe
-* an object of IO: an arbitrary IO
+* an IO object: an arbitrary IO
 * `true` or `Run::Io::PARENT`: the standard IO of the parent process of a running process (STDIN/STDOUT/STDERR)
 * `false` or `Run::Io::NULL`: no IO (/dev/null)
 
