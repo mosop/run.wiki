@@ -12,7 +12,7 @@ cg.command ":P"
 cg.run.wait # prints "what's wrong on :P"
 ```
 
-You must inherits Run::CommandGroup and use the inheriting class for setting callbacks because callbacks are set to the class-level variables.
+You must inherits Run::CommandGroup and use the inheriting class for setting callbacks because callbacks are set to the class variables.
 
 ## Events
 
