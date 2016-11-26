@@ -5,7 +5,7 @@ process = Run::Command.new("sleep", %w(100)).run
 puts "100 seconds elapsed."
 ```
 
-To synchronize with running processes, use the process instance's #wait method. 
+To synchronize with running processes, use the process object's #wait method. 
 
 ```crystal
 process = Run::Command.new("sleep", %w(100)).run
