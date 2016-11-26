@@ -2,6 +2,6 @@
 * [[Running Contexts]]
 * [[Running and Waiting]]
 * [[Context Attributes]]
-* [[Getting Process Information]]
+* [[Accessing Running Processes]]
 * [[Abort]]
 * [[Callbacks And Events]]
