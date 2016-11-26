@@ -30,7 +30,7 @@ In this example, if `wget http://essential.com` exits with an error. an exit sig
 
 ### Signal Number
 
-The default signal number on abort is Signal::TERM (15). You can specify the number with the `abort_signal` attribute.
+The default signal number on aborts is Signal::TERM (15). You can specify the number with the `abort_signal` attribute.
 
 ```crystal
 cg = Run::CommandGroup.new do |g|
