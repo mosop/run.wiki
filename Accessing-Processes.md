@@ -1,18 +1,6 @@
 Command#run and CommandGroup#run return a instance of Run::Process or Run::ProcessGroup respectively. The instance is used for accessing running processes.
 
-For example, if you want to wait for a command to exit, use the #wait method.
-
-```crystal
-process = Run::Command.new("wget", "http://heavy.com").run
-
-# do other things
-
-process.wait
-
-# get the results from wget
-```
-
-Or, if you want to test if a command is successfully terminated, use #success? method.
+For example, if you want to test if a command is successfully terminated, use #success? method.
 
 ```crystal
 process = Run::Command.new("try-somthing-command").run
