@@ -11,7 +11,7 @@ class WhatsWrong < Run::CommandGroup
   end
 end
 
-cg = CallingOnAbort.new
+cg = WhatsWrong.new
 cg.command ":P"
 cg.run.wait
 ```
