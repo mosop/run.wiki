@@ -18,7 +18,7 @@ cg.run # prints these faces
 
 ## Parallel Processing
 
-Child commands in a command group are run sequentially as default. To run them asynchronously, use the parallel context attribute.
+Child commands in a command group are run sequentially as default. To run them in parallel, use the parallel context attribute.
 
 ```crystal
 cg = Run::CommandGroup.new
