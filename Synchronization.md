@@ -2,6 +2,7 @@ Commands are run asynchronously in forked processes. For example, the following 
 
 ```crystal
 process = Run::Command.new("sleep", %w(100)).run
+# no wait
 puts "100 seconds elapsed."
 ```
 
