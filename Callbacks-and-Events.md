@@ -3,7 +3,7 @@ You can set callbacks to command groups. A callback is a Proc object and called 
 ```crystal
 class WhatsWrong < Run::CommandGroup
   on_abort do |cg, pg|
-    puts "what's wrong on #{pg.single_processes.first.context.command}"
+    puts "what's wrong on #{pg.first.context.command}"
   end
 end
 
