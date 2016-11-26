@@ -1,0 +1,14 @@
+Commands run asynchronously in forked processes. For example, the following code is wrong.
+
+```crystal
+process = Run::Command.new("sleep", %w(100)).run
+puts "100 seconds elapsed."
+```
+
+To synchronize running processes, use the process instance's #wait method. 
+
+```crystal
+process = Run::Command.new("sleep", %w(100)).run
+process.wait
+puts "100 seconds elapsed."
+```
