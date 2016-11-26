@@ -19,7 +19,7 @@ A Bool that specifies whether to pass the current environment variables to runne
 IOs passed to runner processes. The types are:
 
 * `Run::Io::PIPE`: a new pipe
-* an object of `IO::FileDescriptor`: an arbitrary file IO
+* an object of IO: an arbitrary IO
 * `true` or `Run::Io::PARENT`: the standard IO of the parent process of a running process (STDIN/STDOUT/STDERR)
 * `false` or `Run::Io::NULL`: no IO (/dev/null)
 
@@ -33,8 +33,22 @@ A Bool that specifies whether to run commands in the system's shell. If it is sp
 
 A working directory's path as a String. If it is specified multiple times in nested contexts, all the paths are concatenated from outside. Relative paths are resolved.
 
-## async
+## parallel
 
 A Bool that specifies whether to run commands asynchronously. If it is specified multiple times in nested contexts, the nearest one is used. The default value is false.
 
 Note: This attribute is only for command groups. Running a single command is always asynchronous.
+
+## abort_on_error
+
+A Bool that specifies whether to abort all existing processes when thie process returns an error. If it is specified multiple times in nested contexts, the nearest one is used. The default value is false.
+
+## abort_timeout
+
+Specifies how is waited for each process to be killed when an abort is occurred. If it is specified multiple times in nested contexts, the nearest one is used. The default value is Run::Timeout::NO_WAIT.
+
+This is one of:
+
+* an N value of Number::Primitive: waits for N seconds
+* Run::Timeout::INIFINITE: waits forever
+* Run::Timeout::NO_WAIT: never waits
