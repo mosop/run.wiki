@@ -1,10 +1,12 @@
 To run commands, create an instance of Run::Command or Run::CommandGroup, and call its #run method.
 
-Run::Command is for running a single command and Run::CommandGroup is for running multiple commands.
+Run::Command is for running a single command.
 
 ```crystal
 Run::Command.new("echo", [":)"]).run # => prints ":)"
 ```
+
+Run::CommandGroup is for running multiple commands.
 
 ```crystal
 cg = Run::CommandGroup.new
