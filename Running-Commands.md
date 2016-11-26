@@ -14,3 +14,14 @@ cg.command "sleep", ["5"]
 cg.command "echo", ["X)"]
 cg.run # sleeps 5 seconds and prints "X)" 
 ```
+
+## Parallel Processing
+
+To run multiple commands asynchronously, use the parallel context attribute.
+
+```crystal
+cg = Run::CommandGroup.new
+cg.command "sleep", ["100"]
+cg.command "echo", ["leave you, sleepy"]
+cg.run
+```
