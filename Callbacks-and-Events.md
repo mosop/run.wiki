@@ -19,7 +19,7 @@ cg.run.wait
 This prints:
 
 ```
---: :P: command not found
+:P: command not found
 what's wrong, :P!
 what's wrong, :P!!
 ```
