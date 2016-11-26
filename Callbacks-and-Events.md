@@ -3,25 +3,25 @@ You can set callbacks to command groups. A callback is a Proc object and called 
 ```crystal
 class WhatsWrong < Run::CommandGroup
   on_abort do |cg, pg|
-    puts "what's wrong, #{pg.first.context.command}!!"
+    puts "what's wrong?"
   end
 
   on_abort_process do |cg, p|
-    puts "what's wrong, #{p.context.command}!"
+    puts "what's wrong, #{p.context.command}?"
   end
 end
 
 cg = WhatsWrong.new
-cg.command ":P", abort_on_error: true
+cg.command "/bin/bash", ["-c", "exit 2"], abort_on_error: true
+cg.command "sleep", %w(100)
 cg.run.wait
 ```
 
 This prints:
 
 ```
-:P: command not found
-what's wrong, :P!
-what's wrong, :P!!
+what's wrong?
+what's wrong, sleep?
 ```
 
 You must inherits Run::CommandGroup and use the inheriting class for setting callbacks because callbacks are set to the class variables.
