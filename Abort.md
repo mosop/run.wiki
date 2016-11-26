@@ -1,5 +1,3 @@
-## Abort
-
 An abort is an unwanted or unexpected termination of commands suspended by several reasons.
 
 In Crystal Run, all the running processes are separated and asynchronous. So, even if some command is aborted, others will be continued.
