@@ -1,4 +1,4 @@
-To run commands, create an instance of Run::Command or Run::CommandGroup, and call its #run method.
+To run commands, create an instance of Run::Command or Run::CommandGroup and call its #run method.
 
 Run::Command is for running a single command.
 
