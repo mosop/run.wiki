@@ -23,5 +23,5 @@ To run multiple commands asynchronously, use the parallel context attribute.
 cg = Run::CommandGroup.new
 cg.command "sleep", ["100"]
 cg.command "echo", ["leave you, sleepy"]
-cg.run
+cg.run parallel: true
 ```
