@@ -10,9 +10,10 @@ Run::CommandGroup is for running multiple commands.
 
 ```crystal
 cg = Run::CommandGroup.new
-cg.command "sleep", ["5"]
-cg.command "echo", ["X)"]
-cg.run # sleeps 5 seconds and prints "X)" 
+[":)", ":P", ":X"].each do |face|
+  cg.command "echo", [face]
+end
+cg.run # prints these faces 
 ```
 
 ## Parallel Processing
