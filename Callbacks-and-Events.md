@@ -1,7 +1,7 @@
 You can set callbacks to command groups. A callback is a Proc object and called when the corresponding event is occurred.
 
 ```crystal
-class CallingOnAbort < Run::CommandGroup
+class WhatsWrong < Run::CommandGroup
   on_abort do |cg, pg|
     puts "what's wrong on #{pg.single_processes.first}"
   end
