@@ -52,5 +52,5 @@ Specifies how is waited for each process to be killed when an abort is occurred.
 The types are:
 
 * an N value of Number::Primitive: waits for N seconds
-* Run::Timeout::INIFINITE: waits forever
+* Run::Timeout::INFINITE: waits forever
 * Run::Timeout::NO_WAIT: never waits
