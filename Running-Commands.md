@@ -18,7 +18,7 @@ cg.run # prints these faces
 
 ## Parallel Processing
 
-To run multiple commands asynchronously, use the parallel context attribute.
+To run multiple commands asynchronously with a command group, use the parallel context attribute.
 
 ```crystal
 cg = Run::CommandGroup.new
