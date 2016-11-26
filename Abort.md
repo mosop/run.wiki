@@ -26,9 +26,11 @@ end
 cg.run parallel: true
 ```
 
-In this example, if `wget http://essential.com` exits with an error. a TERM signal is sent to the process of `wget http://optional.com`, only if the process is left.
+In this example, if `wget http://essential.com` exits with an error. an exit signal is sent to the process of `wget http://optional.com`, only if the process is left.
 
-You can specify a signal number with the `abort_signal` attribute.
+## Signal on Abort
+
+The default signal number on abort is Signal::TERM. You can specify the number with the `abort_signal` attribute.
 
 ```crystal
 cg = Run::CommandGroup.new do |g|
