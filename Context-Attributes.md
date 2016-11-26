@@ -18,7 +18,9 @@ A Bool that specifies whether to pass the current environment variables to runne
 
 ## input, output, error
 
-IOs passed to runner processes. The types are:
+IOs passed to runner processes.
+
+The types are:
 
 * Run::Io::PIPE: a new pipe
 * an arbitrary IO object
@@ -47,10 +49,12 @@ A Bool that specifies whether to abort all existing processes when thie process 
 
 ## abort_timeout
 
-Specifies how is waited for each process to be killed when an abort is occurred. If it is specified multiple times in nested contexts, the nearest one is used. The default value is Run::Timeout::NO_WAIT.
+Specifies how is waited for each process to be killed when an abort is occurred.
 
 The types are:
 
 * an N value of Number::Primitive: waits for N seconds
 * Run::Timeout::INFINITE: waits forever
 * Run::Timeout::NO_WAIT: never waits
+
+If it is specified multiple times in nested contexts, the nearest one is used. The default value is Run::Timeout::NO_WAIT.
