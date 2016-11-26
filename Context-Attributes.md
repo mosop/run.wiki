@@ -49,7 +49,7 @@ A Bool that specifies whether to abort all existing processes when thie process 
 
 Specifies how is waited for each process to be killed when an abort is occurred. If it is specified multiple times in nested contexts, the nearest one is used. The default value is Run::Timeout::NO_WAIT.
 
-This is one of:
+The types are:
 
 * an N value of Number::Primitive: waits for N seconds
 * Run::Timeout::INIFINITE: waits forever
