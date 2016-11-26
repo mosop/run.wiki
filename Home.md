@@ -3,6 +3,7 @@
 * [[Context Attributes]]
 * [[Parallel Processing]]
 * [[Abort]]
+* [[Callback]]
 * [[Running Single Commands]]
 * [[Running Multiple Commands with Command Groups]]
 * [[Running Commands Asynchronously]]
