@@ -13,7 +13,7 @@ end
 
 cg = WhatsWrong.new
 cg.command "/bin/bash", ["-c", "exit 2"], abort_on_error: true
-cg.command "sleep", %w(100)
+cg.command "sleep", ["100"]
 cg.run.wait
 ```
 
