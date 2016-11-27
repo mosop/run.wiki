@@ -30,7 +30,7 @@ You must inherits Run::CommandGroup and use the inheriting class for setting cal
 
 ### on_abort(&block : (Run::CommandGroup, Run::ProcessGroup) -> _)
 
-Occurs when all the single processes in a process group are killed or timed out on abort.
+Occurs when all the descendant processes in a process group are killed or timed out on abort.
 
 ### on_process_abort(&block : (Run::CommandGroup, Run::Process) -> _)
 
