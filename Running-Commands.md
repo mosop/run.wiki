@@ -26,3 +26,18 @@ cg.command "sleep", ["100"]
 cg.command "echo", ["leave you, sleepy"]
 cg.run parallel: true
 ```
+
+Note: The parallel attribute is not inherited from the parent context.
+
+```crystal
+cg = Run::CommandGroup.new(parallel: true) do |g|
+  g.group do
+    cmd "sleep", %w(1)
+    cmd "sleep", %w(1)
+    cmd "sleep", %w(1)
+  end
+end
+cg.run.wait
+```
+
+This waits for 3 seconds not 1.
