@@ -28,10 +28,18 @@ You must inherit Run::CommandGroup and use the inheriting class for setting call
 
 ## Events
 
-### on_abort(&block : (Run::CommandGroup, Run::ProcessGroup) -> _)
+### on_abort(&block : (Run::CommandGroup, Run::Process) -> _)
+
+Occurs when a single process are killed or timed out on abort.
+
+### on_group_abort(&block : (Run::CommandGroup, Run::ProcessGroup) -> _)
 
 Occurs when all the descendant processes in a process group are killed or timed out on abort.
 
-### on_process_abort(&block : (Run::CommandGroup, Run::Process) -> _)
+### on_success(&block : (Run::CommandGroup, Run::Process) -> _)
 
-Occurs when a single process are killed or timed out on abort.
+### on_group_success(&block : (Run::CommandGroup, Run::ProcessGroup) -> _)
+
+### on_error(&block : (Run::CommandGroup, Run::Process) -> _)
+
+### on_group_error(&block : (Run::CommandGroup, Run::ProcessGroup) -> _)
