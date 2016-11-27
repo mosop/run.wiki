@@ -4,6 +4,5 @@
 * [[Synchronization]]
 * [[Context Attributes]]
 * [[Accessing Processes]]
-* [[Naming Commands]]
 * [[Abort]]
 * [[Callbacks And Events]]
