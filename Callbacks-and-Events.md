@@ -6,7 +6,7 @@ class WhatsWrong < Run::CommandGroup
     puts "what's wrong?"
   end
 
-  on_abort_process do |cg, p|
+  on_process_abort do |cg, p|
     puts "what's wrong, #{p.context.command}?"
   end
 end
