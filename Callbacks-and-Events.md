@@ -32,6 +32,6 @@ You must inherits Run::CommandGroup and use the inheriting class for setting cal
 
 Occurs when all the descendant processes in a process group are killed or timed out on abort.
 
-### on_abort_process(&block : (Run::CommandGroup, Run::Process) -> _)
+### on_process_abort(&block : (Run::CommandGroup, Run::Process) -> _)
 
 Occurs when a single process are killed or timed out on abort.
