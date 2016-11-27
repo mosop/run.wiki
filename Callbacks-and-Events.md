@@ -2,11 +2,11 @@ You can set callbacks to command groups. A callback is a Proc object and called 
 
 ```crystal
 class WhatsWrong < Run::CommandGroup
-  on_abort do |cg, pg|
+  on_group_abort do |cg, pg|
     puts "what's wrong?"
   end
 
-  on_process_abort do |cg, p|
+  on_abort do |cg, p|
     puts "what's wrong, #{p.context.command}?"
   end
 end
