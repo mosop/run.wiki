@@ -24,7 +24,7 @@ what's wrong?
 what's wrong, sleep?
 ```
 
-You must inherits Run::CommandGroup and use the inheriting class for setting callbacks because callbacks are set to the class variables.
+You must inherit Run::CommandGroup and use the inheriting class for setting callbacks because callbacks are set to the class variables.
 
 ## Events
 
