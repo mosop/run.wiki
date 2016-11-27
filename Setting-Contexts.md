@@ -9,7 +9,7 @@ cmd.run "pwd", chdir: "../sibling" # => prints "/path/to/sibling"
 cmd.run "pwd", chdir: "/path/to/absolute" # => prints "/path/to/absolute"
 ```
 
-You can nest contexts using command groups, ad infinitum.
+You can set nested contexts using command groups, ad infinitum.
 
 ```crystal
 cg = Run::CommandGroup.new(chdir: "/path/to/base") do |g|
