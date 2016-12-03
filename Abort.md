@@ -1,6 +1,6 @@
 An abort is an unwanted or unexpected termination of commands suspended by several reasons.
 
-In Crystal Run, all the running processes are separated and asynchronous. So, even if some command is terminated with error, others will be continued.
+In Crystal Run, all the running processes are separated and asynchronous. So, even if some command is terminated with an error, others will be continued.
 
 If you want to stop commands running when some command fails, set the `abort_on_error` attribute into contexts.
 
