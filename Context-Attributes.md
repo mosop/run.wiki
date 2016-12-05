@@ -4,11 +4,11 @@ A command name as a String. If it is specified multiple times in nested contexts
 
 ## args
 
-Arguments as an Array(String). If it is specified multiple times in nested contexts, all the values are concatenated from outside.
+Arguments as an Array(String). If it is specified multiple times in nested contexts, all the values are concatenated from the outer context.
 
 ## env
 
-Environment variables as a Hash(String, String). If it is specified multiple times in nested contexts, all the values are merged from outside. 
+Environment variables as a Hash(String, String). If it is specified multiple times in nested contexts, all the values are merged from the outer context. 
 
 ## clear_env
 
@@ -35,7 +35,7 @@ A Bool that specifies whether to run commands in the system's shell. If it is sp
 
 ## chdir
 
-A working directory's path as a String. If it is specified multiple times in nested contexts, all the paths are concatenated from outside. Relative paths are resolved.
+A working directory's path as a String. If it is specified multiple times in nested contexts, all the paths are concatenated from the outer context. Relative paths are resolved.
 
 ## parallel
 
@@ -45,7 +45,7 @@ Note: This attribute is only for command groups. Running a single command is alw
 
 ## abort_on_error
 
-A Bool that specifies whether to abort all existing processes when thie process returns an error. If it is specified multiple times in nested contexts, the nearest one is used. The default value is false.
+A Bool that specifies whether to abort all existing processes when the process returns an error. If it is specified multiple times in nested contexts, the nearest one is used. The default value is false.
 
 ## abort_timeout
 
