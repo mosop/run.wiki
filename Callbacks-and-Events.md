@@ -1,3 +1,5 @@
+Note: This feature is not supported from 0.5.
+
 You can set callbacks to command groups. A callback is a Proc object and called when the corresponding event is occurred.
 
 ```crystal
