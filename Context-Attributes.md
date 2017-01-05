@@ -45,7 +45,7 @@ Note: This attribute is only for command groups.
 
 ## abort_on_error
 
-A Bool that specifies whether to abort all existing processes when the process returns an error. If it is specified multiple times in nested contexts, the nearest one is used. The default value is false.
+A Bool that specifies whether to abort all existing processes when the process returns an error. If it is specified in parent contexts, the nearest one is used. The default value is false.wnwnr
 
 ## abort_timeout
 
