@@ -39,9 +39,9 @@ A working directory's path as a String. If it is specified multiple times in nes
 
 ## parallel
 
-A Bool that specifies whether to run commands asynchronously. Even if it is specified multiple times in nested contexts, the current value is used. The default value is false.
+A Bool that specifies whether to run child commands asynchronously. Even if it is specified multiple times in nested contexts, the current value is used. The default value is false.
 
-Note: This attribute is only for command groups. A single command is always immediately run.
+Note: This attribute is only for command groups.
 
 ## abort_on_error
 
