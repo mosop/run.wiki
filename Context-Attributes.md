@@ -39,13 +39,13 @@ A working directory's path as a String. If it is specified multiple times in nes
 
 ## parallel
 
-A Bool that specifies whether to run child commands asynchronously. Even if it is specified multiple times in nested contexts, the current value is used. The default value is false.
+A Bool that specifies whether to run child commands asynchronously. Even if it is specified in parent contexts, the current value is used. The default value is false.
 
 Note: This attribute is only for command groups.
 
 ## abort_on_error
 
-A Bool that specifies whether to abort all existing processes when the process returns an error. If it is specified in parent contexts, the nearest one is used. The default value is false.wnwnr
+A Bool that specifies whether to abort all existing processes when the process returns an error. If it is specified multiple times in nested contexts, the nearest one is used. The default value is false.wnwnr
 
 ## abort_timeout
 
