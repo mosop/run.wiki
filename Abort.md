@@ -39,3 +39,12 @@ cg = Run::CommandGroup.new do |g|
 end
 ```
 
+### Aborting Globally
+
+You can abort all processes by the `Run.abort` method.
+
+```crystal
+Signal::INT.trap do |signal|
+  Run.abort signal
+end
+```
