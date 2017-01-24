@@ -26,7 +26,7 @@ end
 cg.run parallel: true
 ```
 
-In this example, if `wget http://essential.com` exits with an error. an exit signal is sent to the process of `wget http://optional.com`, only if the process is left.
+In this example, if `wget http://essential.com` exits with an error. An exit signal is sent to the process of `wget http://optional.com`, only if the process is left.
 
 ### Signal Number
 
