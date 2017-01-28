@@ -1,4 +1,4 @@
-The *context* is a main concept in the library. A context has several attributes, command names, arguments, working directories..., etc.
+The *context* is a main concept in this library. A context has several attributes, command names, arguments, working directories..., etc.
 
 Contexts can be nested. For example, you can specify a base directory and relative directories to the base directory.
 
