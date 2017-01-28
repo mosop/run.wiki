@@ -1,6 +1,6 @@
 The *context* is a main concept in this library. A context has several attributes, command names, arguments, working directories..., etc.
 
-Contexts can be nested. For example, you can specify a base directory and relative directories to the base directory.
+Contexts can be nested. For example, you can separately configure a base directory and relative directories to the base directory.
 
 ```crystal
 cmd = Run::Command.new(chdir: "/path/to/base")
